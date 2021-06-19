@@ -1,0 +1,1 @@
+Pada progress pekan kedua saya masih memikirkan konsep dari aplikasi web yang akan dibuat, saya masih memikirkan bagaimana web ini akan bekerja.
